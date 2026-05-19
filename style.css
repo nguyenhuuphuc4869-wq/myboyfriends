@@ -1,0 +1,79 @@
+.pic1,
+.pic2,
+.pic3,
+.pic4,
+.pic5,
+.pic6,
+.pic7,
+.pic8,
+.pic9,
+.pic10,
+.pic11
+
+{
+    display: inline-block;
+    background-color: rgb(212, 129, 212);
+    border-radius: 30px;
+    padding : 20px;
+    margin :6px;
+    padding-top: 30px;
+
+
+}
+body{
+    text-align: center;
+    background-color: rgb(238, 206, 238);
+    
+}
+a{
+    background-color: rgb(189, 47, 189);
+    padding : 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    
+}
+button,
+a{
+    display: inline-block;
+    margin : 10px;
+    border-radius: 10px;
+    padding :8px 20px
+
+}
+button:hover{
+    background-color: rgb(231, 231, 231);
+    
+    cursor : pointer;
+    border : 3px solid rgb(255, 4, 196);
+    transform: scale(1.1);
+    transition: all 0.5s ease;
+    
+}
+a:hover{
+    background-color: rgb(255, 12, 162);
+    
+    cursor : pointer;
+    border : 2px solid rgb(255, 4, 196);
+    transform: scale(1.1);
+    transition: all 0.5s ease;
+    
+}
+img{
+    border-radius: 40px;;
+}
+.pic1:hover,
+.pic2:hover,
+.pic3:hover,
+.pic4:hover,
+.pic5:hover,
+.pic6:hover,
+.pic7:hover,
+.pic8:hover,
+.pic9:hover,
+.pic10:hover,
+.pic11:hover{
+    transform: scale(1.1);
+    transition: all 0.5s ease;
+    background-color: rgb(232, 84, 175);
+}
